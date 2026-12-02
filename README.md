@@ -1,19 +1,19 @@
 # Implementación de una Arquitectura Integrada Big Data y BI — Maquipesa Ingenieros E.I.R.L.
 
 > **Proyecto Final — Base de Datos Avanzadas y Big Data (NRC: 16811)**  
-> **Universidad Privada del Norte (UPN)** · Facultad de Ingeniería · Ingeniería de Sistemas Computacionales · Período `2026-2` · Cajamarca, Perú[cite: 1]
+> **Universidad Privada del Norte (UPN)** · Facultad de Ingeniería · Ingeniería de Sistemas Computacionales · Período `2026-2` · Cajamarca, Perú
 
 ---
 
 ## 1. Descripción General y Contexto Empresarial
 
-**Maquipesa Ingenieros E.I.R.L.** es una empresa del sector metalmecánico e industrial con operaciones en **Cajamarca** y **Trujillo**, dedicada a la fabricación de carrocerías (furgón, tolva, cisterna), procesamiento de perfiles metálicos (planchas, tubos y aceros) y mantenimiento correctivo/preventivo de maquinaria pesada[cite: 1].
+**Maquipesa Ingenieros E.I.R.L.** es una empresa del sector metalmecánico e industrial con operaciones en **Cajamarca** y **Trujillo**, dedicada a la fabricación de carrocerías (furgón, tolva, cisterna), procesamiento de perfiles metálicos (planchas, tubos y aceros) y mantenimiento correctivo/preventivo de maquinaria pesada.
 
 ### Problemática de Ingeniería
 La operación transaccional diaria (compras, contratos, turnos, horas extras, órdenes de mantenimiento y pagos) se gestionaba en una base de datos relacional normalizada (**3FN**) mientras se ejecutaban consultas analíticas pesadas directamente sobre las tablas operacionales en producción[cite: 1]. Esto provocaba[cite: 1]:
 * Bloqueos de tablas (*table locks*) y degradación de la concurrencia operativa[cite: 1].
 * Latencias promedio de **1,800 ms** (`1.8 s`) en consultas analíticas simples y hasta **8,500 ms** (`8.5 s`) en reportes consolidados mensuales[cite: 1].
-* Dificultad para evaluar rentabilidad por línea de producto, rotación de inventario de insumos metálicos, sobrecostos por horas extras y disponibilidad de maquinaria[cite: 1].
+* Dificultad para evaluar rentabilidad por línea de producto, rotación de inventario de insumos metálicos, sobrecostos por horas extras y disponibilidad de maquinaria.
 
 ### Solución Implementada
 Se diseñó e implementó una **arquitectura híbrida y desacoplada** que separa[cite: 1]:
